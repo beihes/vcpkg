@@ -17,8 +17,8 @@
       "port-version": 0
     },
     "abseil": {
-      "baseline": "20260107.1",
-      "port-version": 4
+      "baseline": "20260817.0",
+      "port-version": 0
     },
     "absent": {
       "baseline": "0.3.1",
@@ -85,7 +85,7 @@
       "port-version": 7
     },
     "alembic": {
-      "baseline": "1.8.12",
+      "baseline": "1.8.13",
       "port-version": 0
     },
     "alibabacloud-oss-cpp-sdk-v2": {
@@ -158,7 +158,7 @@
     },
     "angle": {
       "baseline": "chromium_7258",
-      "port-version": 3
+      "port-version": 5
     },
     "ankurvdev-embedresource": {
       "baseline": "0.0.12",
@@ -193,7 +193,7 @@
       "port-version": 1
     },
     "approval-tests-cpp": {
-      "baseline": "10.13.0",
+      "baseline": "10.14.0",
       "port-version": 0
     },
     "appstream": {
@@ -281,7 +281,7 @@
       "port-version": 0
     },
     "armadillo": {
-      "baseline": "15.8.0",
+      "baseline": "15.8.1",
       "port-version": 0
     },
     "arp1it-minecraft-server-status": {
@@ -401,7 +401,7 @@
       "port-version": 0
     },
     "attica": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "attr": {
@@ -473,7 +473,7 @@
       "port-version": 0
     },
     "aws-c-auth": {
-      "baseline": "1.1.0",
+      "baseline": "1.2.1",
       "port-version": 0
     },
     "aws-c-cal": {
@@ -481,7 +481,7 @@
       "port-version": 0
     },
     "aws-c-common": {
-      "baseline": "1.0.7",
+      "baseline": "1.0.8",
       "port-version": 0
     },
     "aws-c-compression": {
@@ -493,7 +493,7 @@
       "port-version": 0
     },
     "aws-c-http": {
-      "baseline": "1.3.1",
+      "baseline": "1.3.2",
       "port-version": 0
     },
     "aws-c-io": {
@@ -517,7 +517,7 @@
       "port-version": 0
     },
     "aws-crt-cpp": {
-      "baseline": "0.44.7",
+      "baseline": "0.44.9",
       "port-version": 0
     },
     "aws-lambda-cpp": {
@@ -689,7 +689,7 @@
       "port-version": 0
     },
     "behaviortree-cpp": {
-      "baseline": "4.11.1",
+      "baseline": "4.11.2",
       "port-version": 0
     },
     "benchmark": {
@@ -797,8 +797,8 @@
       "port-version": 1
     },
     "blitz": {
-      "baseline": "2020-03-25",
-      "port-version": 7
+      "baseline": "2024-04-01",
+      "port-version": 0
     },
     "bloomberg-quantum": {
       "baseline": "2023-02-03",
@@ -809,7 +809,7 @@
       "port-version": 0
     },
     "blosc2": {
-      "baseline": "3.9.1",
+      "baseline": "3.9.2",
       "port-version": 0
     },
     "blpapi": {
@@ -821,7 +821,7 @@
       "port-version": 0
     },
     "bluez-qt": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "boinc": {
@@ -910,7 +910,7 @@
     },
     "boost-cmake": {
       "baseline": "1.92.0",
-      "port-version": 0
+      "port-version": 1
     },
     "boost-cobalt": {
       "baseline": "1.92.0",
@@ -1318,7 +1318,7 @@
     },
     "boost-redis": {
       "baseline": "1.92.0",
-      "port-version": 0
+      "port-version": 1
     },
     "boost-regex": {
       "baseline": "1.92.0",
@@ -1530,7 +1530,7 @@
     },
     "brpc": {
       "baseline": "1.18.0",
-      "port-version": 0
+      "port-version": 1
     },
     "brunocodutra-metal": {
       "baseline": "2.1.4",
@@ -1553,7 +1553,7 @@
       "port-version": 0
     },
     "buck-yeh-bux": {
-      "baseline": "1.12.7",
+      "baseline": "1.13.2",
       "port-version": 0
     },
     "buck-yeh-bux-sqlite": {
@@ -1660,6 +1660,10 @@
       "baseline": "5.0.9",
       "port-version": 0
     },
+    "capy": {
+      "baseline": "2026-12-16",
+      "port-version": 0
+    },
     "cargs": {
       "baseline": "1.2.0",
       "port-version": 0
@@ -1753,7 +1757,7 @@
       "port-version": 0
     },
     "chadwick": {
-      "baseline": "0.11.0",
+      "baseline": "0.12.0",
       "port-version": 0
     },
     "chaiscript": {
@@ -1825,7 +1829,7 @@
       "port-version": 0
     },
     "clap-cleveraudio": {
-      "baseline": "1.2.10",
+      "baseline": "1.2.11",
       "port-version": 0
     },
     "clapack": {
@@ -2093,7 +2097,7 @@
       "port-version": 0
     },
     "cpp-httplib": {
-      "baseline": "0.70.0",
+      "baseline": "0.71.0",
       "port-version": 0
     },
     "cpp-ipc": {
@@ -2276,10 +2280,6 @@
       "baseline": "0.14.0",
       "port-version": 0
     },
-    "crossguid": {
-      "baseline": "2021-10-22",
-      "port-version": 3
-    },
     "crow": {
       "baseline": "1.3.5",
       "port-version": 0
@@ -2341,7 +2341,7 @@
       "port-version": 17
     },
     "cudnn-frontend": {
-      "baseline": "1.35.0",
+      "baseline": "1.35.1",
       "port-version": 0
     },
     "cunit": {
@@ -2411,6 +2411,14 @@
     "cxxopts": {
       "baseline": "3.3.1",
       "port-version": 1
+    },
+    "cycfi-infra": {
+      "baseline": "2026-10-09",
+      "port-version": 0
+    },
+    "cycfi-q": {
+      "baseline": "1.5.5",
+      "port-version": 0
     },
     "cyclonedds": {
       "baseline": "0.10.5",
@@ -2544,10 +2552,6 @@
       "baseline": "2026-09-29",
       "port-version": 0
     },
-    "devicenameresolver": {
-      "baseline": "2016-06-26",
-      "port-version": 4
-    },
     "devil": {
       "baseline": "1.8.0",
       "port-version": 13
@@ -2585,24 +2589,24 @@
       "port-version": 0
     },
     "directxmesh": {
-      "baseline": "2026-05-07",
-      "port-version": 1
+      "baseline": "2026-12-14",
+      "port-version": 0
     },
     "directxsdk": {
       "baseline": "jun10",
-      "port-version": 8
+      "port-version": 9
     },
     "directxtex": {
-      "baseline": "2026-05-07",
-      "port-version": 1
+      "baseline": "2026-12-14",
+      "port-version": 0
     },
     "directxtk": {
-      "baseline": "2026-05-07",
-      "port-version": 2
+      "baseline": "2026-12-14",
+      "port-version": 0
     },
     "directxtk12": {
-      "baseline": "2026-05-07",
-      "port-version": 2
+      "baseline": "2026-12-14",
+      "port-version": 0
     },
     "dirent": {
       "baseline": "1.26",
@@ -2626,10 +2630,6 @@
     },
     "dispenso": {
       "baseline": "1.7.0",
-      "port-version": 0
-    },
-    "distorm": {
-      "baseline": "3.5.2b",
       "port-version": 0
     },
     "dlfcn-win32": {
@@ -2685,7 +2685,7 @@
       "port-version": 0
     },
     "drekar-launch-process-cpp": {
-      "baseline": "0.1.0",
+      "baseline": "0.1.3",
       "port-version": 0
     },
     "drlibs": {
@@ -2821,7 +2821,7 @@
       "port-version": 0
     },
     "ecm": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "ecos": {
@@ -2870,7 +2870,7 @@
     },
     "elements": {
       "baseline": "1.0.2",
-      "port-version": 1
+      "port-version": 2
     },
     "elfio": {
       "baseline": "3.12",
@@ -2973,8 +2973,8 @@
       "port-version": 0
     },
     "f3d": {
-      "baseline": "3.2.0",
-      "port-version": 1
+      "baseline": "3.5.0",
+      "port-version": 0
     },
     "faad2": {
       "baseline": "2.11.4",
@@ -3021,7 +3021,7 @@
       "port-version": 0
     },
     "fast-float": {
-      "baseline": "9.0.0",
+      "baseline": "9.0.1",
       "port-version": 0
     },
     "fast-obj": {
@@ -3177,11 +3177,11 @@
       "port-version": 0
     },
     "flatbuffers": {
-      "baseline": "25.12.19",
+      "baseline": "26.12.11",
       "port-version": 0
     },
     "flatbush": {
-      "baseline": "1.7.0",
+      "baseline": "1.8.0",
       "port-version": 0
     },
     "flatcc": {
@@ -3201,7 +3201,7 @@
       "port-version": 1
     },
     "fluent-qt": {
-      "baseline": "1.13.2",
+      "baseline": "1.13.4",
       "port-version": 0
     },
     "fluidlite": {
@@ -3209,7 +3209,7 @@
       "port-version": 0
     },
     "fluidsynth": {
-      "baseline": "2.6.3",
+      "baseline": "2.6.4",
       "port-version": 0
     },
     "flux": {
@@ -3277,7 +3277,7 @@
       "port-version": 0
     },
     "freerdp": {
-      "baseline": "3.32.2",
+      "baseline": "3.34.2",
       "port-version": 0
     },
     "freetds": {
@@ -3297,7 +3297,7 @@
       "port-version": 2
     },
     "frei0r": {
-      "baseline": "3.6.0",
+      "baseline": "3.9.1",
       "port-version": 0
     },
     "fribidi": {
@@ -3642,7 +3642,7 @@
     },
     "graphicsmagick": {
       "baseline": "1.3.49",
-      "port-version": 0
+      "port-version": 1
     },
     "graphite2": {
       "baseline": "1.3.15",
@@ -3657,7 +3657,7 @@
       "port-version": 0
     },
     "grpc": {
-      "baseline": "1.86.0",
+      "baseline": "1.86.1",
       "port-version": 0
     },
     "grppi": {
@@ -4212,6 +4212,10 @@
       "baseline": "5.4.0",
       "port-version": 1
     },
+    "jfalcou-spy": {
+      "baseline": "4.0.0",
+      "port-version": 0
+    },
     "jhasse-poly2tri": {
       "baseline": "2023-12-27",
       "port-version": 2
@@ -4313,7 +4317,7 @@
       "port-version": 1
     },
     "kalshi-cpp": {
-      "baseline": "0.12.0",
+      "baseline": "0.14.0",
       "port-version": 0
     },
     "kangaru": {
@@ -4321,23 +4325,23 @@
       "port-version": 0
     },
     "karchive": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kauth": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kbookmarks": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kbreezeicons": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kcalendarcore": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kcenon-common-system": {
@@ -4345,31 +4349,31 @@
       "port-version": 0
     },
     "kcmutils": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kcodecs": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kcolorscheme": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kcompletion": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kconfig": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kconfigwidgets": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kcoreaddons": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kcp": {
@@ -4377,7 +4381,7 @@
       "port-version": 0
     },
     "kcrash": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kdalgorithms": {
@@ -4389,7 +4393,7 @@
       "port-version": 0
     },
     "kdbusaddons": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kddockwidgets": {
@@ -4397,7 +4401,7 @@
       "port-version": 0
     },
     "kdeclarative": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kdgpu": {
@@ -4421,8 +4425,8 @@
       "port-version": 1
     },
     "kdstatemachineeditor": {
-      "baseline": "2.0.0",
-      "port-version": 2
+      "baseline": "2.3.1",
+      "port-version": 0
     },
     "kdutils": {
       "baseline": "0.1.13",
@@ -4597,7 +4601,7 @@
       "port-version": 0
     },
     "kf6-solid": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kfr": {
@@ -4605,27 +4609,27 @@
       "port-version": 0
     },
     "kglobalaccel": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kguiaddons": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kholidays": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "ki18n": {
-      "baseline": "6.32.0",
-      "port-version": 0
+      "baseline": "6.33.0",
+      "port-version": 1
     },
     "kiconthemes": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kidletime": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kinectsdk1": {
@@ -4641,11 +4645,11 @@
       "port-version": 0
     },
     "kio": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kirigami": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kissfft": {
@@ -4657,15 +4661,15 @@
       "port-version": 0
     },
     "kitemmodels": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kitemviews": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kjobwidgets": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kleidiai": {
@@ -4679,6 +4683,10 @@
     "knet": {
       "baseline": "1.1.0",
       "port-version": 1
+    },
+    "knewstuff": {
+      "baseline": "6.33.0",
+      "port-version": 0
     },
     "knncolle": {
       "baseline": "3.1.1",
@@ -4697,23 +4705,27 @@
       "port-version": 1
     },
     "knotifications": {
-      "baseline": "6.32.0",
-      "port-version": 0
+      "baseline": "6.33.0",
+      "port-version": 1
     },
     "komihash": {
       "baseline": "5.34",
       "port-version": 0
     },
     "kpackage": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
+      "port-version": 0
+    },
+    "kparts": {
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kplotting": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kquickcharts": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "krabsetw": {
@@ -4721,7 +4733,7 @@
       "port-version": 0
     },
     "krb5": {
-      "baseline": "1.22.3",
+      "baseline": "1.22.4",
       "port-version": 0
     },
     "krpc": {
@@ -4733,19 +4745,19 @@
       "port-version": 0
     },
     "kservice": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kstatusnotifieritem": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "ktexttemplate": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "ktextwidgets": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "ktx": {
@@ -4753,8 +4765,8 @@
       "port-version": 0
     },
     "kubazip": {
-      "baseline": "0.3.15",
-      "port-version": 1
+      "baseline": "0.3.16",
+      "port-version": 0
     },
     "kubernetes": {
       "baseline": "0.14.0",
@@ -4762,6 +4774,10 @@
     },
     "kuku": {
       "baseline": "4.0.0",
+      "port-version": 0
+    },
+    "kuserfeedback": {
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kvasir-mpl": {
@@ -4773,15 +4789,15 @@
       "port-version": 0
     },
     "kwallet": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kwidgetsaddons": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kwindowsystem": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "kwsys": {
@@ -4789,7 +4805,7 @@
       "port-version": 1
     },
     "kxmlgui": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "lager": {
@@ -4853,7 +4869,7 @@
       "port-version": 0
     },
     "level-zero": {
-      "baseline": "1.36.0",
+      "baseline": "1.37.0",
       "port-version": 0
     },
     "leveldb": {
@@ -4974,7 +4990,7 @@
     },
     "libcanberra": {
       "baseline": "0.30",
-      "port-version": 4
+      "port-version": 5
     },
     "libcap": {
       "baseline": "2.78",
@@ -5057,7 +5073,7 @@
       "port-version": 0
     },
     "libdatachannel": {
-      "baseline": "0.24.9",
+      "baseline": "0.25.0",
       "port-version": 0
     },
     "libdatrie": {
@@ -5129,7 +5145,7 @@
       "port-version": 0
     },
     "libe57format": {
-      "baseline": "3.4.1",
+      "baseline": "3.5.0",
       "port-version": 0
     },
     "libebur128": {
@@ -5181,7 +5197,7 @@
       "port-version": 0
     },
     "libfabric": {
-      "baseline": "2.6.0",
+      "baseline": "2.7.0",
       "port-version": 0
     },
     "libffi": {
@@ -5245,7 +5261,7 @@
       "port-version": 0
     },
     "libgit2": {
-      "baseline": "1.9.7",
+      "baseline": "1.9.8",
       "port-version": 0
     },
     "libgme": {
@@ -5305,7 +5321,7 @@
       "port-version": 1
     },
     "libhsplasma": {
-      "baseline": "2025-11-04",
+      "baseline": "2026-12-06",
       "port-version": 0
     },
     "libhv": {
@@ -5456,6 +5472,10 @@
       "baseline": "0.3.0",
       "port-version": 0
     },
+    "libmavlike": {
+      "baseline": "2026-09-28",
+      "port-version": 0
+    },
     "libmaxminddb": {
       "baseline": "1.14.0",
       "port-version": 0
@@ -5506,7 +5526,7 @@
     },
     "libmount": {
       "baseline": "2.42.4",
-      "port-version": 0
+      "port-version": 1
     },
     "libmpeg2": {
       "baseline": "0.5.1",
@@ -5573,7 +5593,7 @@
       "port-version": 0
     },
     "libnotify": {
-      "baseline": "0.8.8",
+      "baseline": "0.8.9",
       "port-version": 0
     },
     "libnsgif": {
@@ -5629,7 +5649,7 @@
       "port-version": 0
     },
     "liboqs": {
-      "baseline": "0.15.0",
+      "baseline": "0.17.0",
       "port-version": 0
     },
     "liborigin": {
@@ -5869,8 +5889,8 @@
       "port-version": 0
     },
     "libsoup": {
-      "baseline": "3.8.1",
-      "port-version": 1
+      "baseline": "3.8.2",
+      "port-version": 0
     },
     "libspatialindex": {
       "baseline": "2.1.0",
@@ -5966,7 +5986,7 @@
     },
     "libtorrent": {
       "baseline": "2.1.3",
-      "port-version": 0
+      "port-version": 1
     },
     "libtracepoint": {
       "baseline": "1.4.0",
@@ -6021,7 +6041,7 @@
       "port-version": 3
     },
     "libupnp": {
-      "baseline": "22.4.0",
+      "baseline": "22.4.1",
       "port-version": 0
     },
     "liburcu": {
@@ -6292,6 +6312,10 @@
       "baseline": "1.2.0",
       "port-version": 0
     },
+    "lidaixingchen-randx": {
+      "baseline": "2.1.0",
+      "port-version": 0
+    },
     "lief": {
       "baseline": "0.17.6",
       "port-version": 1
@@ -6369,7 +6393,7 @@
       "port-version": 0
     },
     "llvm": {
-      "baseline": "23.1.7",
+      "baseline": "23.1.8",
       "port-version": 0
     },
     "lmdb": {
@@ -6469,7 +6493,7 @@
       "port-version": 1
     },
     "luau": {
-      "baseline": "0.749",
+      "baseline": "0.750",
       "port-version": 0
     },
     "lunarg-vulkantools": {
@@ -6601,8 +6625,8 @@
       "port-version": 0
     },
     "mariadb-connector-cpp": {
-      "baseline": "1.1.5",
-      "port-version": 1
+      "baseline": "1.1.9",
+      "port-version": 0
     },
     "marisa-trie": {
       "baseline": "0.3.1",
@@ -6617,19 +6641,19 @@
       "port-version": 0
     },
     "mas-bandwidth-netcode": {
-      "baseline": "1.4.3",
+      "baseline": "1.5.0",
       "port-version": 0
     },
     "mas-bandwidth-reliable": {
-      "baseline": "1.4.0",
+      "baseline": "1.4.6",
       "port-version": 0
     },
     "mas-bandwidth-serialize": {
-      "baseline": "1.15.0",
+      "baseline": "2.2.0",
       "port-version": 0
     },
     "mas-bandwidth-yojimbo": {
-      "baseline": "1.11.0",
+      "baseline": "1.16.1",
       "port-version": 0
     },
     "matajoh-libnpy": {
@@ -6676,9 +6700,21 @@
       "baseline": "1.7.2",
       "port-version": 0
     },
+    "mavlink": {
+      "baseline": "2026-09-28",
+      "port-version": 0
+    },
+    "mavlink-libevents": {
+      "baseline": "2026-09-28",
+      "port-version": 0
+    },
+    "mavsdk": {
+      "baseline": "4.5.0",
+      "port-version": 0
+    },
     "mbedtls": {
-      "baseline": "3.6.5",
-      "port-version": 1
+      "baseline": "3.6.8",
+      "port-version": 0
     },
     "mcap": {
       "baseline": "2.2.0",
@@ -6697,7 +6733,7 @@
       "port-version": 0
     },
     "mdl-sdk": {
-      "baseline": "2026.0.2",
+      "baseline": "2026.1.0",
       "port-version": 0
     },
     "mdns": {
@@ -6889,8 +6925,8 @@
       "port-version": 1
     },
     "modemmanager-qt": {
-      "baseline": "6.32.0",
-      "port-version": 1
+      "baseline": "6.33.0",
+      "port-version": 0
     },
     "modern-cpp-kafka": {
       "baseline": "2024.07.03",
@@ -6953,7 +6989,7 @@
       "port-version": 17
     },
     "mpark-patterns": {
-      "baseline": "2019-10-03",
+      "baseline": "2024-11-27",
       "port-version": 0
     },
     "mpark-variant": {
@@ -7137,11 +7173,11 @@
       "port-version": 2
     },
     "nanoarrow": {
-      "baseline": "0.9.0",
+      "baseline": "0.10.0",
       "port-version": 0
     },
     "nanobench": {
-      "baseline": "4.6.0",
+      "baseline": "4.7.0",
       "port-version": 0
     },
     "nanobind": {
@@ -7149,11 +7185,11 @@
       "port-version": 0
     },
     "nanodbc": {
-      "baseline": "3.0.8",
+      "baseline": "3.0.9",
       "port-version": 0
     },
     "nanoflann": {
-      "baseline": "2.0.2",
+      "baseline": "2.1.0",
       "port-version": 0
     },
     "nanogui": {
@@ -7292,6 +7328,10 @@
       "baseline": "1.58.1",
       "port-version": 0
     },
+    "networkmanager-qt": {
+      "baseline": "6.33.0",
+      "port-version": 0
+    },
     "ng-log": {
       "baseline": "0.8.4",
       "port-version": 0
@@ -7397,7 +7437,7 @@
       "port-version": 0
     },
     "nu-book-zxing-cpp": {
-      "baseline": "3.2.1",
+      "baseline": "3.2.2",
       "port-version": 0
     },
     "nuklear": {
@@ -7497,8 +7537,8 @@
       "port-version": 0
     },
     "oboe": {
-      "baseline": "1.10.0",
-      "port-version": 1
+      "baseline": "1.11.2",
+      "port-version": 0
     },
     "observer-ptr-lite": {
       "baseline": "0.4.0",
@@ -7545,7 +7585,7 @@
       "port-version": 6
     },
     "ompl": {
-      "baseline": "2.0.2",
+      "baseline": "2.0.3",
       "port-version": 0
     },
     "omplapp": {
@@ -7581,7 +7621,7 @@
       "port-version": 0
     },
     "open62541": {
-      "baseline": "1.5.10",
+      "baseline": "1.5.11",
       "port-version": 0
     },
     "open62541pp": {
@@ -7601,7 +7641,7 @@
       "port-version": 1
     },
     "opencc": {
-      "baseline": "1.4.1",
+      "baseline": "1.4.2",
       "port-version": 0
     },
     "opencensus-cpp": {
@@ -7690,7 +7730,7 @@
     },
     "openmpi": {
       "baseline": "5.0.11",
-      "port-version": 0
+      "port-version": 1
     },
     "openmvg": {
       "baseline": "2.1",
@@ -7841,7 +7881,7 @@
       "port-version": 0
     },
     "otl": {
-      "baseline": "4.0.509",
+      "baseline": "4.0.516",
       "port-version": 0
     },
     "outcome": {
@@ -7849,7 +7889,7 @@
       "port-version": 0
     },
     "oxygen-icons": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "p-ranav-csv": {
@@ -7869,8 +7909,8 @@
       "port-version": 1
     },
     "paho-mqtt": {
-      "baseline": "1.3.16",
-      "port-version": 2
+      "baseline": "1.3.17",
+      "port-version": 0
     },
     "paho-mqttpp3": {
       "baseline": "1.6.0",
@@ -7949,8 +7989,8 @@
       "port-version": 7
     },
     "pcre2": {
-      "baseline": "10.49",
-      "port-version": 3
+      "baseline": "10.50",
+      "port-version": 0
     },
     "pdal": {
       "baseline": "2.10.1",
@@ -8057,8 +8097,8 @@
       "port-version": 1
     },
     "pkgconf": {
-      "baseline": "3.0.3",
-      "port-version": 1
+      "baseline": "3.0.11",
+      "port-version": 0
     },
     "plasma-wayland-protocols": {
       "baseline": "1.21.0",
@@ -8261,11 +8301,11 @@
       "port-version": 0
     },
     "prison": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "proj": {
-      "baseline": "9.9.0",
+      "baseline": "9.9.1",
       "port-version": 0
     },
     "projectm": {
@@ -8285,8 +8325,8 @@
       "port-version": 0
     },
     "protobuf": {
-      "baseline": "7.36.2",
-      "port-version": 1
+      "baseline": "7.37.0",
+      "port-version": 0
     },
     "protobuf-c": {
       "baseline": "1.5.2",
@@ -8377,12 +8417,12 @@
       "port-version": 7
     },
     "python3": {
-      "baseline": "3.14.11",
+      "baseline": "3.15.3",
       "port-version": 0
     },
     "qca": {
-      "baseline": "2.3.10",
-      "port-version": 1
+      "baseline": "2.3.12",
+      "port-version": 0
     },
     "qcbor": {
       "baseline": "1.6.1",
@@ -8453,7 +8493,7 @@
       "port-version": 1
     },
     "qt": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qt-advanced-docking-system": {
@@ -8461,7 +8501,7 @@
       "port-version": 0
     },
     "qt3d": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qt5": {
@@ -8637,71 +8677,71 @@
       "port-version": 0
     },
     "qt5compat": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtactiveqt": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtapplicationmanager": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtbase": {
-      "baseline": "6.12.0",
-      "port-version": 1
+      "baseline": "6.12.1",
+      "port-version": 0
     },
     "qtcanvaspainter": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtcharts": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtcoap": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtconnectivity": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtdatavis3d": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtdeclarative": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtdeviceutilities": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtdoc": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtgraphs": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtgrpc": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qthttpserver": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtimageformats": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtinterfaceframework": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtkeychain": {
@@ -8713,119 +8753,119 @@
       "port-version": 0
     },
     "qtlanguageserver": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtlocation": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtlottie": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtmqtt": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtmultimedia": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtnetworkauth": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtopcua": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtpositioning": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtquick3d": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtquick3dphysics": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtquickeffectmaker": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtquicktimeline": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtremoteobjects": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtscxml": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtsensors": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtserialbus": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtserialport": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtshadertools": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtspeech": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtsvg": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qttasktree": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qttools": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qttranslations": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtvirtualkeyboard": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtwayland": {
-      "baseline": "6.12.0",
-      "port-version": 0
+      "baseline": "6.12.1",
+      "port-version": 1
     },
     "qtwebchannel": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtwebengine": {
-      "baseline": "6.140.0",
+      "baseline": "6.140.1",
       "port-version": 0
     },
     "qtwebsockets": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "qtwebview": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "quadtree": {
@@ -8881,8 +8921,8 @@
       "port-version": 5
     },
     "ragel": {
-      "baseline": "6.10",
-      "port-version": 7
+      "baseline": "6.11",
+      "port-version": 0
     },
     "random123": {
       "baseline": "1.14.0",
@@ -8913,12 +8953,12 @@
       "port-version": 0
     },
     "rapidfuzz-cpp": {
-      "baseline": "3.4.0",
+      "baseline": "4.0.0",
       "port-version": 0
     },
     "rapidhash": {
       "baseline": "3",
-      "port-version": 1
+      "port-version": 2
     },
     "rapidjson": {
       "baseline": "2025-02-26",
@@ -8945,7 +8985,7 @@
       "port-version": 0
     },
     "raygui": {
-      "baseline": "4.0",
+      "baseline": "5.0",
       "port-version": 0
     },
     "raylib": {
@@ -9081,7 +9121,7 @@
       "port-version": 0
     },
     "restinio": {
-      "baseline": "0.7.9.1",
+      "baseline": "0.7.10",
       "port-version": 0
     },
     "resultlib": {
@@ -9105,7 +9145,7 @@
       "port-version": 0
     },
     "rhash": {
-      "baseline": "1.4.6",
+      "baseline": "1.4.7",
       "port-version": 0
     },
     "rhasheq": {
@@ -9197,7 +9237,7 @@
       "port-version": 3
     },
     "rsig": {
-      "baseline": "0.2.1",
+      "baseline": "0.3.0",
       "port-version": 0
     },
     "rsm-binary-io": {
@@ -9281,11 +9321,11 @@
       "port-version": 10
     },
     "s2geometry": {
-      "baseline": "0.13.1",
+      "baseline": "0.14.0",
       "port-version": 0
     },
     "s2n": {
-      "baseline": "1.7.15",
+      "baseline": "1.7.16",
       "port-version": 0
     },
     "safeint": {
@@ -9309,8 +9349,8 @@
       "port-version": 2
     },
     "salome-med-fichier": {
-      "baseline": "4.1.1",
-      "port-version": 6
+      "baseline": "6.0.1",
+      "port-version": 0
     },
     "salome-medcoupling": {
       "baseline": "9.10.0",
@@ -9337,7 +9377,7 @@
       "port-version": 0
     },
     "scintilla": {
-      "baseline": "5.6.7",
+      "baseline": "5.6.9",
       "port-version": 0
     },
     "scinumtools3": {
@@ -9477,7 +9517,7 @@
       "port-version": 0
     },
     "sentry-native": {
-      "baseline": "0.17.7",
+      "baseline": "0.17.8",
       "port-version": 0
     },
     "septag-dmon": {
@@ -9529,7 +9569,7 @@
       "port-version": 0
     },
     "shader-slang": {
-      "baseline": "2026.23.1",
+      "baseline": "2026.24.1",
       "port-version": 0
     },
     "shaderc": {
@@ -9585,7 +9625,7 @@
       "port-version": 5
     },
     "simage": {
-      "baseline": "1.8.4",
+      "baseline": "1.8.5",
       "port-version": 0
     },
     "simbody": {
@@ -9605,7 +9645,7 @@
       "port-version": 0
     },
     "simdjson": {
-      "baseline": "5.4.0",
+      "baseline": "5.4.1",
       "port-version": 0
     },
     "simdutf": {
@@ -9709,11 +9749,15 @@
       "port-version": 0
     },
     "slickquant-alpaca-cpp": {
-      "baseline": "0.3.2",
+      "baseline": "0.3.3",
       "port-version": 0
     },
     "slickquant-hyperliquid-cpp": {
-      "baseline": "0.4.2",
+      "baseline": "0.5.0",
+      "port-version": 0
+    },
+    "slickquant-oanda-v20-cpp": {
+      "baseline": "0.1.0",
       "port-version": 0
     },
     "slikenet": {
@@ -9765,7 +9809,7 @@
       "port-version": 0
     },
     "soapysdr": {
-      "baseline": "0.8.1",
+      "baseline": "0.9.0",
       "port-version": 0
     },
     "sobjectizer": {
@@ -9809,7 +9853,7 @@
       "port-version": 0
     },
     "sonnet": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "sophus": {
@@ -9881,7 +9925,7 @@
       "port-version": 1
     },
     "spglib": {
-      "baseline": "2.7.0",
+      "baseline": "2.8.0",
       "port-version": 0
     },
     "spimpl": {
@@ -10236,6 +10280,10 @@
       "baseline": "1.1.0",
       "port-version": 0
     },
+    "svector": {
+      "baseline": "1.4.0",
+      "port-version": 0
+    },
     "svt-av1": {
       "baseline": "4.3.1",
       "port-version": 0
@@ -10249,11 +10297,11 @@
       "port-version": 0
     },
     "symengine": {
-      "baseline": "0.15.0",
+      "baseline": "0.16.1",
       "port-version": 0
     },
     "syntax-highlighting": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "syscalls-cpp": {
@@ -10397,7 +10445,7 @@
       "port-version": 0
     },
     "threadweaver": {
-      "baseline": "6.32.0",
+      "baseline": "6.33.0",
       "port-version": 0
     },
     "thrift": {
@@ -10493,7 +10541,7 @@
       "port-version": 0
     },
     "tinyobjloader": {
-      "baseline": "2.0.0rc13",
+      "baseline": "2.0.1",
       "port-version": 0
     },
     "tinyorm": {
@@ -10617,7 +10665,7 @@
       "port-version": 1
     },
     "tree-sitter": {
-      "baseline": "0.27.2",
+      "baseline": "0.27.3",
       "port-version": 0
     },
     "tree-sitter-c": {
@@ -10653,7 +10701,7 @@
       "port-version": 1
     },
     "trompeloeil": {
-      "baseline": "49",
+      "baseline": "50",
       "port-version": 0
     },
     "try-catcher": {
@@ -10745,7 +10793,7 @@
       "port-version": 2
     },
     "unimail-cpp-sdk": {
-      "baseline": "1.1.0",
+      "baseline": "1.2.0",
       "port-version": 0
     },
     "units": {
@@ -10773,7 +10821,7 @@
       "port-version": 0
     },
     "unrar": {
-      "baseline": "7.3.2",
+      "baseline": "7.3.3",
       "port-version": 0
     },
     "upa-url": {
@@ -10941,7 +10989,7 @@
       "port-version": 0
     },
     "vcpkg-qt-android-gradle": {
-      "baseline": "6.12.0",
+      "baseline": "6.12.1",
       "port-version": 0
     },
     "vcpkg-tool-castxml": {
@@ -11094,7 +11142,7 @@
     },
     "vtk": {
       "baseline": "9.3.0-pv5.12.1",
-      "port-version": 18
+      "port-version": 20
     },
     "vtk-compile-tools": {
       "baseline": "9.3.0-pv5.12.1",
@@ -11213,7 +11261,7 @@
       "port-version": 0
     },
     "webview2-sdk": {
-      "baseline": "1.0.4370.26",
+      "baseline": "1.0.4402.50",
       "port-version": 0
     },
     "wepoll": {
@@ -11344,6 +11392,10 @@
       "baseline": "10.0.10320",
       "port-version": 5
     },
+    "wuffs": {
+      "baseline": "0.3.6",
+      "port-version": 0
+    },
     "wukong-easy-sdk": {
       "baseline": "0.1.0",
       "port-version": 0
@@ -11398,6 +11450,10 @@
     },
     "xbitmaps": {
       "baseline": "1.1.4",
+      "port-version": 0
+    },
+    "xbuffer": {
+      "baseline": "2.1.1",
       "port-version": 0
     },
     "xbyak": {
@@ -11457,7 +11513,7 @@
       "port-version": 0
     },
     "xlsxio": {
-      "baseline": "0.2.37",
+      "baseline": "0.2.38",
       "port-version": 0
     },
     "xmlsec": {
@@ -11705,7 +11761,7 @@
       "port-version": 0
     },
     "zxc": {
-      "baseline": "1.0.3",
+      "baseline": "1.1.0",
       "port-version": 0
     },
     "zycore": {

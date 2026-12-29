@@ -4185,8 +4185,8 @@
       "port-version": 0
     },
     "itk": {
-      "baseline": "5.4.4",
-      "port-version": 2
+      "baseline": "5.4.8",
+      "port-version": 0
     },
     "itlib": {
       "baseline": "1.12.2",

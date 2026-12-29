@@ -1,7 +1,6 @@
 {
   "name": "itk",
-  "version": "5.4.4",
-  "port-version": 2,
+  "version": "5.4.8",
   "description": "Insight Segmentation and Registration Toolkit (ITK) is used for image processing and analysis.",
   "homepage": "https://github.com/InsightSoftwareConsortium/ITK",
   "license": "Apache-2.0",
@@ -71,6 +70,10 @@
         }
       ]
     },
+    "montage": {
+      "description": "Build ITKMontage module for image stitching.",
+      "supports": "!x86"
+    },
     "opencl": {
       "description": "Use OpenCL",
       "dependencies": [
@@ -124,10 +127,6 @@
           "default-features": false
         }
       ]
-    },
-    "montage": {
-        "description": "Build ITKMontage module for image stitching.",
-        "supports": "!x86"
     }
   }
 }

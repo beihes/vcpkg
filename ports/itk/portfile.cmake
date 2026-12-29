@@ -14,7 +14,7 @@ vcpkg_from_github(
         When updating the ITK version and SHA512, remember to update the remote module versions below.
         Try `vcpkg install itk[core,cuda,rtk] --only-downloads` for suggestions and verification.
     #]]
-    SHA512 225de9963e8eaf93ac32ca4a75c4e7aa887c8e926483c5aca0a4c77ef0e6cc6db4561f96a9ec3b936524ea698702705e8dc2c4a2e6a155733a12c0b3098ae11c
+    SHA512 1199938baee0a1f989e3f523814fbb7a58cd84b73038e90bbc7b40b357829fe10bc4a3d4f569e8a8c6085bcebf5eb9510cae7f9eadbe8260c32473d807b5406f
     HEAD_REF master
     PATCHES
         dependencies.diff
@@ -34,27 +34,19 @@ file(REMOVE_RECURSE
     "${SOURCE_PATH}/Modules/ThirdParty/VNL/src"
 )
 
-set(cuda_common_ref 0c20c4ef10d81910c8b2ac4e8446a1544fce3b60)
-set(cuda_common_sha 0eb1a6fe85e695345a49887cdd65103bedab72e01ae85ed03e16a8a296c6cb69a8d889a57b22dde7fcc69df4f604c274b04234c8ece306d08361fac5db029069)
+set(cuda_common_ref 77a87cbf3db4b3dd3510406bb484b5ca070917ee)
+set(cuda_common_sha 134a05f7c7ad0de10849a99367bb93d7baa1176c686aa0adb90a51746919f35b5ea2a2068d7126adb94253b1c46a9cedb7f3cbaa56dc1c30d8593b1459e6741b)
 file(STRINGS "${SOURCE_PATH}/Modules/Remote/CudaCommon.remote.cmake" cuda_common_git_tag REGEX "GIT_TAG")
 if(NOT cuda_common_git_tag MATCHES "${cuda_common_ref}")
     message(FATAL_ERROR "cuda_common_ref/sha must be updated, new ${cuda_common_git_tag}")
 endif()
 if("cuda" IN_LIST FEATURES)
-    vcpkg_download_distfile(FIX_CUDA_DEPRECATED_cudaDeviceProp_clockRate
-        URLS https://github.com/RTKConsortium/ITKCudaCommon/commit/3e2fcd022191194b4bb3d3419ddcd77656f6d9ee.diff?full_index=1
-        FILENAME itk-cuda-common-fix-deprecated-cudaDevicePro-clockrate-3e2fcd022191194b4bb3d3419ddcd77656f6d9ee.diff
-        SHA512 878152dea720b0c0d163266a1798b8c2461bbdea14996f306659f80a7c5a5abe809ac96c01ccd07b820fa97ca54b168a7f6de34fabdee23856efe4af0dd53432
-    )
-
     vcpkg_from_github(
         OUT_SOURCE_PATH RTK_SOURCE_PATH
         REPO RTKConsortium/ITKCudaCommon
         REF "${cuda_common_ref}"
         SHA512 "${cuda_common_sha}"
         HEAD_REF master
-        PATCHES
-            "${FIX_CUDA_DEPRECATED_cudaDeviceProp_clockRate}"
     )
     file(REMOVE_RECURSE "${SOURCE_PATH}/Modules/Remote/CudaCommon")
     file(RENAME "${RTK_SOURCE_PATH}" "${SOURCE_PATH}/Modules/Remote/CudaCommon")
@@ -92,8 +84,8 @@ if("rtk" IN_LIST FEATURES)
     file(COPY_FILE "${SOURCE_PATH}/Modules/Remote/RTK/COPYRIGHT.TXT" "${SOURCE_PATH}/RTK COPYRIGHT.TXT")
 endif()
 
-set(montage_ref f310be543baf7b233d231c6040a2d509d62bacba)
-set(montage_sha ab376f3cc611bcbac4e6c1f22b971933e909f3473eb03e140653a6fbd2ef209fe28b4fc6eae5dcfe8c30b32ed4c1974d7643dff4fb8ec1e4ce4af7bcefd6b0c2)
+set(montage_ref f2ba56b24c81a0ac61639d349688d26673a65f73)
+set(montage_sha 25a72e9fd38f6c56f2d34714ae213b5ad5ee1d3c199d6dc17681f33ae7f26c92aa3d28d1af16ca84d8882825ff972aaa27289a9b9beefa9803f3d932284e8ff0)
 file(STRINGS "${SOURCE_PATH}/Modules/Remote/Montage.remote.cmake" montage_git_tag REGEX "GIT_TAG")
 if(NOT montage_git_tag MATCHES "${montage_ref}")
     message(FATAL_ERROR "montage_ref/sha must be updated, new ${montage_git_tag}")
